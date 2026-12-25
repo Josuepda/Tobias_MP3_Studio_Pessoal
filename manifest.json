@@ -1,0 +1,18 @@
+{
+  "name": "Tobias MP3 Studio",
+  "short_name": "Tobias MP3",
+  "description": "Editor pessoal de áudio MP3 e metadados ID3 direto no navegador.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#212529",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/s%C3%A9rio/Cabe%C3%A7a%20do%20Tobias.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
